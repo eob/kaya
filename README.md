@@ -25,5 +25,6 @@ Or holler at [me](https://edwardbenson.com) directly:
 ## Kaya Links
 
 - 📚 [Documentation](https://kaya-lang.org/docs)
+- 📜 [License](https://kaya-lang.org/license) — the Kaya Beta License (free to use, incl. commercially; no redistribution or hosting-as-a-service)
 - ⬇️ [Install guide](https://kaya-lang.org/docs/installing)
 - 🎨 [Showcase](https://kaya-lang.org/showcase)
